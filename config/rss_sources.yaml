@@ -1,0 +1,64 @@
+# 目标公众号配置（支持多个）
+target_accounts:
+  # 主要风格1：猫笔刀（财经犀利风格）
+  - name: "猫笔刀"
+    rss_url: "https://plink.anyfeeder.com/weixin/maobidao"
+    description: "财经类公众号，风格犀利直白，每晚10:15更新"
+    style_weight: 0.3  # 风格权重（30%）
+    keywords: ["股市", "财经", "投资", "A股"]
+
+  # 主要风格2：数字生命卡兹克（AI科技风格）
+  - name: "数字生命卡兹克"
+    account_id: "Rockhazix"
+    zhihu_user: "Khazix"  # 知乎用户ID（公众号内容同步至知乎）
+    # 采集策略：使用知乎文章（与公众号内容同步）
+    # 知乎主页: https://www.zhihu.com/people/Khazix
+    collection_method: "zhihu"  # 使用知乎采集
+    description: "AI科技博主，内容前沿深入，激发对AI的好奇"
+    style_weight: 0.7  # 风格权重（70%，因为你的内容是AI相关）
+    keywords: ["AI", "人工智能", "ChatGPT", "大模型", "AIGC"]
+
+# 你的公众号定位
+my_account:
+  focus: "AI相关"
+  target_style: "融合猫笔刀的犀利直白 + 数字生命卡兹克的科技前沿感"
+  tone: "专业但接地气，有观点但不傲慢"
+
+# 参考素材来源（AI科技方向）
+reference_sources:
+  ai_news:
+    - name: "机器之心"
+      rss_url: "https://rsshub.app/jiqizhixin/latest"
+      description: "AI前沿资讯"
+
+    - name: "量子位"
+      rss_url: "https://rsshub.app/qbitai"
+      description: "AI科技媒体"
+
+    - name: "新智元"
+      rss_url: "https://rsshub.app/aiweekly"
+      description: "AI行业观察"
+
+  ai_tech:
+    - name: "少数派AI"
+      rss_url: "https://rsshub.app/sspai/topics"
+      description: "AI工具和应用"
+
+    - name: "36氪AI"
+      rss_url: "https://rsshub.app/36kr/news/artificial-intelligence"
+      description: "AI创业投资"
+
+  global_ai:
+    - name: "OpenAI博客"
+      rss_url: "https://rsshub.app/openai/blog"
+      description: "OpenAI官方动态"
+
+    - name: "HuggingFace"
+      rss_url: "https://rsshub.app/huggingface/blog"
+      description: "开源AI模型"
+
+# RSSHub配置
+rsshub:
+  base_url: "https://rsshub.app"
+  timeout: 30
+  retry: 3

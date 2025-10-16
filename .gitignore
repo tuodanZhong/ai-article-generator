@@ -1,0 +1,95 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# API Keys (重要：不要上传API密钥)
+*.key
+secrets.json
+credentials.json
+
+# 数据文件 (大文件不上传)
+# output/samples/*.json  # 样本数据太大，选择性上传
+# output/knowledge_base/*.json  # 知识库数据太大
+
+# 生成的文章
+output/articles/*.txt
+output/articles/*.md
+
+# 临时文件
+*.tmp
+*.log
+logs/
+temp/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 测试覆盖率
+.coverage
+htmlcov/
+.pytest_cache/
+
+# 向量数据库文件
+chromadb/
+*.db
+*.sqlite
+
+# 备份文件
+*.bak
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 大数据文件 (可选择性上传小样本)
+output/samples/*_removed.json
+output/samples/*_202*.json
+
+# 敏感信息
+*secret*
+*password*
+*token*

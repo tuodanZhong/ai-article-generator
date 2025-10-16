@@ -1,0 +1,59 @@
+{
+  "web_search": [
+    {
+      "title": "DeepSeek颠覆了什么？——大模型“国产之光”破局的启示 - 新华网",
+      "content": "![](http://www.news.cn/2022newhomepro/mobile/images/logo.png)_手机版_\n\n网站无障碍\n\n[![](http://www.news.cn/2022newhomepro/mobile/images/mac.png)_PC版本_](http://www.news.cn/?f=pad)\n\n[首页](http://m.news.cn/) [学习进行时](http://www.news.cn/politics/xxjxs/index.htm) [高层](http://www.news.cn/politics/leaders/index.htm) [时政](http://www.news.cn/politicspro/mobile/index.html) [人事](http://www.news.cn/politics/xhrs/index.html) [国际](http://www.news.cn/worldpro/mobile/index.html) [财经](http://www.news.cn/fortunepro/mobile/index.html) [网评](http://www.news.cn/comments/index.html) [港澳](http://www.news.cn/gangao/index.html) [台湾](http://www.news.cn/tw/index.html) [思客智库](http://www.news.cn/sikepro/) [全球连线](http://www.news.cn/world/globalink/index.html) [教育](http://education.news.cn/index.htm) [科技](http://www.news.cn/tech/) [科创](http://www.news.cn/sci-tech/index.html) [量子](http://www.news.cn/liangzi/index.html) [体育](http://www.news.cn/sports) [文化](http://www.news.cn/culture/) [健康](http://www.news.cn/health/) [军事](http:/",
+      "link": "http://www.news.cn/tech/20250207/f5d5fb35d6fb48bbb220e3438b682195/c.html",
+      "author": "Web Search",
+      "published": "2025-10-16T08:04:49.714748"
+    },
+    {
+      "title": "DeepSeek V3.1 AI模型核心技術亮點！追上GPT-5、成本超低",
+      "content": "[iframe](https://119b99728ac466181fdcfd019ede1f66.safeframe.googlesyndication.com/nameframe.html)\n\n抱歉，發生錯誤\n\n[跳至導覽](https://hk.finance.yahoo.com/news/deepseek-v3-1-ai%E6%A8%A1%E5%9E%8B%E6%A0%B8%E5%BF%83%E6%8A%80%E8%A1%93%E4%BA%AE%E9%BB%9E-%E8%BF%BD%E4%B8%8Agpt-054003405.html#ybar-navigation) [跳過主要內容](https://hk.finance.yahoo.com/news/deepseek-v3-1-ai%E6%A8%A1%E5%9E%8B%E6%A0%B8%E5%BF%83%E6%8A%80%E8%A1%93%E4%BA%AE%E9%BB%9E-%E8%BF%BD%E4%B8%8Agpt-054003405.html#nimbus-app) [跳至右欄](https://hk.finance.yahoo.com/news/deepseek-v3-1-ai%E6%A8%A1%E5%9E%8B%E6%A0%B8%E5%BF%83%E6%8A%80%E8%A1%93%E4%BA%AE%E9%BB%9E-%E8%BF%BD%E4%B8%8Agpt-054003405.html#right-rail)\n\n[![鉅亨網](https://s.yimg.com/ny/api/res/1.2/UM5hrThmhlnSiBO4o4qlLg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTE0NjtoPTQ4O2NmPXdlYnA-/https://s.yimg.com/os/creatr-uploaded-images/2020-01/147c7630-36ab-11ea-ae7c-5ee7a0016555)](http://www.cnyes.com/ \"鉅亨網\")\n\n# DeepSeek V3.1 AI模型核心技術亮點！追上GPT-5、成本超低\n\n鉅亨網新聞中心\n\n2025年8月25日\n\n[AMD \\\\\n+9.40%](https://hk.finance.yahoo.com/qu",
+      "link": "https://hk.finance.yahoo.com/news/deepseek-v3-1-ai%E6%A8%A1%E5%9E%8B%E6%A0%B8%E5%BF%83%E6%8A%80%E8%A1%93%E4%BA%AE%E9%BB%9E-%E8%BF%BD%E4%B8%8Agpt-054003405.html",
+      "author": "Web Search",
+      "published": "2025-10-16T08:04:49.714763"
+    },
+    {
+      "title": "DeepSeek-V3 正式发布",
+      "content": "[跳到主要内容](https://api-docs.deepseek.com/zh-cn/news/news1226#__docusaurus_skipToContent_fallback)\n\n本页总览\n\n# DeepSeek-V3 正式发布\n\n今天，我们全新系列模型 DeepSeek-V3 首个版本上线并同步开源。\n\n登录官网 [chat.deepseek.com](https://chat.deepseek.com/) 即可与最新版 V3 模型对话。API 服务已同步更新，接口配置无需改动。当前版本的 DeepSeek-V3 暂不支持多模态输入输出。\n\n* * *\n\n## 性能对齐海外领军闭源模型 [​](https://api-docs.deepseek.com/zh-cn/news/news1226\\#%E6%80%A7%E8%83%BD%E5%AF%B9%E9%BD%90%E6%B5%B7%E5%A4%96%E9%A2%86%E5%86%9B%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B \"性能对齐海外领军闭源模型的直接链接\")\n\nDeepSeek-V3 为自研 MoE 模型，671B 参数，激活 37B，在 14.8T token 上进行了预训练。\n\n**论文链接：** [https://github.com/deepseek-ai/DeepSeek-V3/blob/main/DeepSeek\\_V3.pdf](https://github.com/deepseek-ai/DeepSeek-V3/blob/main/DeepSeek_V3.pdf)\n\nDeepSeek-V3 多项评测成绩超越了 Qwen2.5-72B 和 Llama-3.1-405B 等其他开源模型，并在性能上和世界顶尖的闭源模型 GPT-4o 以及 Claude-3.5-Sonnet 不分伯仲。\n\n![](https://cdn.deepseek.com/api-docs/ds_v3_benchmark_hist_zh.jpeg)\n\n- **百科知识：** DeepSeek-V3 在知识类任务（MMLU, MMLU-Pro, GPQA, SimpleQA）上的水平相比前代 DeepSeek-V2.5 显著提升，接近当前表现最好的模型 Claude-3.5-So",
+      "link": "https://api-docs.deepseek.com/zh-cn/news/news1226",
+      "author": "Web Search",
+      "published": "2025-10-16T08:04:49.714767"
+    }
+  ],
+  "twitter": [
+    {
+      "title": "Twitter: 帮我总结一下DeepSeek-V3-0324 模型相对v2 进步的地方",
+      "content": "",
+      "link": "https://twitter.com/i/grok/share/dJG9VsqTprNwhfw29yAkLHHvb",
+      "author": "Twitter",
+      "published": "2025-10-16T08:04:50.939528"
+    },
+    {
+      "title": "Twitter: jianshubiji - 鉴叔",
+      "content": "",
+      "link": "https://x.com/jianshubiji",
+      "author": "Twitter",
+      "published": "2025-10-16T08:04:50.939549"
+    },
+    {
+      "title": "Twitter: 鉴叔",
+      "content": "",
+      "link": "https://x.com/jianshubiji/status/1892055862224826867",
+      "author": "Twitter",
+      "published": "2025-10-16T08:04:50.939554"
+    }
+  ],
+  "reddit": [
+    {
+      "title": "Reddit: 专家称DeepSeek 可能会“终结闭源AI” : r/artificial",
+      "content": "",
+      "link": "https://www.reddit.com/r/artificial/comments/1icwux3/expert_claims_deepseek_could_bring_the_end_of/?tl=zh-hans",
+      "author": "Reddit",
+      "published": "2025-10-16T08:04:52.295380"
+    }
+  ],
+  "wechat": [],
+  "xiaohongshu": []
+}
